@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Products</h1>
+
+<div class="filter">
+    <select id="category" onchange="filterProducts()">
+        <option value="All">All Categories</option>
+        <option value="Mobile">Mobile</option>
+        <option value="Laptop">Laptop</option>
+        <option value="Headphone">Headphone</option>
+    </select>
+
+    <input type="number" id="price"
+    placeholder="Maximum Price" oninput="filterProducts()">
+
+    <select id="sort" onchange="filterProducts()">
+        <option value="default">Sort Products</option>
+        <option value="high">Rating: High to Low</option>
+        <option value="low">Rating: Low to High</option>
+    </select>
+</div>
+
+<div id="products"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
